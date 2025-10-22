@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semangat Kuliah!</title>
+    <style>
+        /* Gaya (CSS) untuk tampilan */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 90%;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #007bff;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .motivational-button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .motivational-button:hover {
+            background-color: #218838;
+            transform: scale(1.05);
+        }
+
+        .message-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            background-color: #fffbe6;
+            color: #856404;
+            display: none; /* Awalnya disembunyikan */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>✨ Semangat Kuliah! ✨</h1>
+
+        <p>Hai 😍 MEIDITHA NURHALIZA 😍 , setiap mata kuliah adalah langkah menuju **masa depan cerah** yang kamu impikan. Proses ini memang menantang, tapi kamu **jauh lebih kuat** dari yang kamu bayangkan.</p>
+        
+        <p>“Jangan stres ya kuliahnya, aku tahu kamu lagi berjuang. Aku bangga kok sama kamu.”, “Kamu boleh sibuk kuliah, tapi jangan lupa ada aku yang selalu ngingetin buat semangat.”</p>
+        
+        <p>Jangan pernah menyerah pada kesulitan. Istirahatlah jika lelah, bukan berhenti. **Kerja kerasmu PASTI akan terbayar.**</p>
+
+        <button class="motivational-button" onclick="tampilkanPesan()">
+            Butuh Energi Tambahan? Klik di Sini! 💪
+        </button>
+
+        <div id="pesanTambahan" class="message-box">
+            "Satu halaman yang kamu pelajari hari ini adalah satu langkah kecil menuju gelar sarjana! Terus maju dan banggakan dirimu!"
+        </div>
+    </div>
+
+    <script>
+        // Logika (JavaScript) untuk interaksi
+        function tampilkanPesan() {
+            const pesanBox = document.getElementById('pesanTambahan');
+            
+            // Tampilkan pesan
+            pesanBox.style.display = 'block';
+
+            // Efek bergetar/goyang (opsional)
+            pesanBox.style.animation = 'shake 0.5s';
+            setTimeout(() => {
+                pesanBox.style.animation = 'none';
+            }, 500);
+        }
+
+        // CSS untuk efek shake (ditempatkan di sini agar tidak membebani bagian CSS utama)
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes shake {
+                0% { transform: translate(1px, 1px) rotate(0deg); }
+                10% { transform: translate(-1px, -2px) rotate(-1deg); }
+                20% { transform: translate(-3px, 0px) rotate(1deg); }
+                30% { transform: translate(3px, 2px) rotate(0deg); }
+                40% { transform: translate(1px, -1px) rotate(1deg); }
+                50% { transform: translate(-1px, 2px) rotate(-1deg); }
+                60% { transform: translate(-3px, 1px) rotate(0deg); }
+                70% { transform: translate(3px, 1px) rotate(-1deg); }
+                80% { transform: translate(-1px, -1px) rotate(1deg); }
+                90% { transform: translate(1px, 2px) rotate(0deg); }
+                100% { transform: translate(1px, -2px) rotate(-1deg); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+</body>
+</html>
